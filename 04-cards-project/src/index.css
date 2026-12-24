@@ -104,7 +104,7 @@ body {
   border: none;
   border-radius: 5px;
   font-size: 12px;
-  column-width: 600;
+ font-weight: 600;   /*It was supposed to be font-weight not column-width*/
 }
 
 .bottom h3{
